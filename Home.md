@@ -1,6 +1,3 @@
-<html>
-<body>
-<!--StartFragment-->
 # Stackformer Wiki
 --
  
@@ -172,7 +169,3 @@ If you are new to the project, start with:
 1. `README.md` for overview,
 2. `stackformer/modules/` for core blocks,
 3. `tests/` for usage patterns and expected behavior.
-
-<!--EndFragment-->
-</body>
-</html>
